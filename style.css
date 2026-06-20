@@ -1,0 +1,80 @@
+h1 {
+    color: blue;
+    font-size: 32px;
+    text-align: center;
+    font-family: Arial, Bauhaus 93, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+}
+h1:hover {
+    color: red;
+    text-decoration: underline;
+}
+p {
+    color: green;
+    font-size: 16px;
+    text-align: center;
+    font-family: Verdana, Geneva, sans-serif;
+    font-weight: normal;
+    font-style: normal;
+}
+button {
+    background-color: #c4ab22; /* Green */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    button-align: center;
+}
+button:hover {
+    background-color: #a01639;
+    box-shadow: 0 5px 15px 0 rgba(0,0,0,0.2);
+    font-size: 40px;
+}
+button:focus {
+    outline: none;
+}
+
+.btn {
+    background-color: yellow;
+    color: black;
+    font-size: 24px;
+    font-weight: 700;
+    padding: 10px 20px;
+    margin: 40px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: orange;
+}
+
+.text-one {
+    font-size: 24px;
+    font-style: italic;
+}
+
+.title-one {
+    text-align: center;
+}
+
+.text-two {
+    text-transform: capitalize;
+}
+
+.text-three {
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.text-four {
+    font-weight: 700;
+}
